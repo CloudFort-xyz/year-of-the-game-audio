@@ -1,0 +1,24 @@
+{
+ "default": {
+  "en": "cori-chatterbox",
+  "hu": "anna"
+ },
+ "packs": {},
+ "voices": {
+  "cori-chatterbox": {"engine": "chatterbox", "ref": "cori", "exaggeration": 0.5, "cfgWeight": 0.5, "licence": "Chatterbox (MIT) cloning Piper en_GB-cori-high (LibriVox, public domain)"},
+  "cori": {"engine": "piper", "model": "en_GB-cori-high", "licence": "Piper voice trained on LibriVox recordings: public domain"},
+  "libritts-r": {"engine": "piper", "model": "en_US-libritts_r-medium", "speaker": 0, "licence": "LibriTTS-R, CC BY 4.0: credit \"LibriTTS-R (openslr.org/141)\""},
+  "anna": {"engine": "piper", "model": "hu_HU-anna-medium", "licence": "Piper voice, OHF-Voice voice-datasets: CC0"},
+  "berta": {"engine": "piper", "model": "hu_HU-berta-medium", "licence": "Piper voice, OHF-Voice voice-datasets: CC0"},
+  "imre": {"engine": "piper", "model": "hu_HU-imre-medium", "licence": "Piper voice, OHF-Voice voice-datasets: CC0"},
+  "espeak-en": {"engine": "espeak", "name": "en", "licence": "test only"},
+  "espeak-hu": {"engine": "espeak", "name": "hu", "licence": "test only"}
+ },
+ "refs": {
+  "cori": {
+   "lang": "en",
+   "text": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness.",
+   "make": {"voice": "cori"}
+  }
+ }
+}

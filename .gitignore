@@ -1,0 +1,7 @@
+# Downloaded tools, environments, model weights and the game repo checkout: all made by render.bat.
+.tools/
+.venvs/
+.cache/
+.work/
+__pycache__/
+*.tmp.mp3

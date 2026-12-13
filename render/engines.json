@@ -1,0 +1,29 @@
+{
+ "piper": {
+  "group": "piper",
+  "requires": ["piper-tts>=1.9,<2"],
+  "check": "import piper_tts",
+  "version": 1,
+  "licence": "Code GPL-3.0 (doesn't cover the audio); each voice's own licence is in voices.json",
+  "languages": "many (one model per voice)",
+  "needsGpu": false
+ },
+ "chatterbox": {
+  "group": "chatterbox",
+  "requires": ["chatterbox-tts==0.1.7", "setuptools<81"],
+  "torch": true,
+  "check": "import chatterbox.tts, perth",
+  "version": 1,
+  "licence": "MIT (code and weights); adds Resemble's inaudible Perth watermark",
+  "languages": "English",
+  "needsGpu": true
+ },
+ "espeak": {
+  "group": "espeak",
+  "requires": [],
+  "version": 1,
+  "licence": "GPL-3.0 program; test use only",
+  "languages": "many",
+  "needsGpu": false
+ }
+}
