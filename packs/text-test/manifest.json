@@ -1,0 +1,59 @@
+{
+ "cards": {
+  "tt001": {
+   "engine": "chatterbox",
+   "lang": "en",
+   "licence": "Chatterbox (MIT) cloning Piper en_GB-cori-high (LibriVox, public domain)",
+   "render": "b5c36581eccba8f0",
+   "seconds": 12.87,
+   "textHash": "f22abd1d72030636",
+   "voice": "cori-chatterbox"
+  },
+  "tt002": {
+   "engine": "chatterbox",
+   "lang": "en",
+   "licence": "Chatterbox (MIT) cloning Piper en_GB-cori-high (LibriVox, public domain)",
+   "render": "0ffef82209276ade",
+   "seconds": 6.99,
+   "textHash": "78b28a3b47ea37bb",
+   "voice": "cori-chatterbox"
+  },
+  "tt003": {
+   "engine": "chatterbox",
+   "lang": "en",
+   "licence": "Chatterbox (MIT) cloning Piper en_GB-cori-high (LibriVox, public domain)",
+   "render": "ba2f612169ee42d4",
+   "seconds": 10.21,
+   "textHash": "24b03dbcac332fe9",
+   "voice": "cori-chatterbox"
+  },
+  "tt004": {
+   "engine": "piper",
+   "lang": "hu",
+   "licence": "Piper voice, OHF-Voice voice-datasets: CC0",
+   "render": "538295b1c265ce9d",
+   "seconds": 6.4,
+   "textHash": "c1488764cfaba599",
+   "voice": "anna"
+  },
+  "tt005": {
+   "engine": "piper",
+   "lang": "hu",
+   "licence": "Piper voice, OHF-Voice voice-datasets: CC0",
+   "render": "b359d7ba2eff1b2d",
+   "seconds": 9.54,
+   "textHash": "c74ff952bd7bfa7a",
+   "voice": "anna"
+  },
+  "tt006": {
+   "engine": "piper",
+   "lang": "hu",
+   "licence": "Piper voice, OHF-Voice voice-datasets: CC0",
+   "render": "b2215ba4898a7a7f",
+   "seconds": 7.22,
+   "textHash": "7a228432c2fd2e9b",
+   "voice": "anna"
+  }
+ },
+ "pack": "text-test"
+}
